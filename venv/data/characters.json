@@ -1,0 +1,163 @@
+[
+   {
+    "name" : "Naruto Uzumaki",
+    "anime" : "Naruto",
+    "quote" : "Believe it!",
+    "image" : "https://raw.githubusercontent.com/Saikiran-90/images/main/naruto.jpg"
+   },
+   {
+    "name" : "Kakashi Hatake",
+    "anime" : "Naruto",
+    "quote" : "In the ninja world, those who break the rules are scum, but those who abandon their friends are worse than scum.",
+    "image" : "https://raw.githubusercontent.com/Saikiran-90/images/main/kkashi.jpg"
+   },
+   {
+      "name" : "Itachi Uchiha",
+      "anime" : "Naruto",
+      "quote" : "People hate me for the decisions i made, but they don't know the choices i had.",
+      "image" : "https://raw.githubusercontent.com/Saikiran-90/images/main/itachi.jpg"
+   },
+
+   {
+      "name" : "Shisui Uchiha",
+      "anime" : "Naruto",
+      "quote" : "The strongest weapon is the one you never have to use.",
+      "image" : "https://raw.githubusercontent.com/Saikiran-90/images/main/shisui.jpg"
+   },
+
+   {
+      "name" : "Sasuke Uchiha",
+      "anime" : "Naruto",
+      "quote" : "I have long since closed my eyes, My only goal is in the darkness.",
+      "image" : "https://raw.githubusercontent.com/Saikiran-90/images/main/sasuke.jpg"
+   },
+   {
+      "name" : "Hashirama Senju",
+      "anime" : "Naruto",
+      "quote" : "The best way to protect people is to have power.",
+      "image" : "https://raw.githubusercontent.com/Saikiran-90/images/main/hashirama.jpg"
+   },
+   {
+      "name" : "Tobirama Senju",
+      "anime" : "Naruto",  
+      "quote" : "Sometimes a man must make hard choices to protect his village.",
+      "image" : "https://raw.githubusercontent.com/Saikiran-90/images/main/tobirama.jpg"
+   },
+
+    {
+    "name": "Hiruzen Sarutobi",
+    "anime": "Naruto",
+    "quote": "The true measure of a shinobi is not how he lives, but how he dies.",
+    "image": "https://raw.githubusercontent.com/Saikiran-90/images/main/hiruzen.jpg"
+  },
+    {
+    "name": "Killer Bee",
+    "anime": "Naruto",
+    "quote": "Yo, my rhymes are killer, my chakra’s a thriller!",
+    "image": "https://raw.githubusercontent.com/Saikiran-90/images/main/bee.jpg"
+  },
+    {
+    "name": "Minato Namikaze",
+    "anime": "Naruto",
+    "quote": "A hero is not one who never falls, but one who gets up again.",
+    "image": "https://raw.githubusercontent.com/Saikiran-90/images/main/minato.jpg"
+  },
+    {
+    "name": "Obito Uchiha",
+    "anime": "Naruto",
+    "quote": "Those who break the rules are scum, but those who abandon their friends are worse than scum.",
+    "image": "https://raw.githubusercontent.com/Saikiran-90/images/main/obito.jpg"
+  },
+    {
+    "name": "Madara Uchiha",
+    "anime": "Naruto",
+    "quote": "Wake up to reality!",
+    "image": "https://raw.githubusercontent.com/Saikiran-90/images/main/madara.jpg"
+  },
+    {
+    "name": "Orochimaru",
+    "anime": "Naruto",
+    "quote": "It’s human nature not to realize the true value of something until they lose it.",
+    "image": "https://raw.githubusercontent.com/Saikiran-90/images/main/orochimaru.jpg"
+  },
+    {
+    "name": "Tsunade Senju",
+    "anime": "Naruto",
+    "quote": "People become stronger because they have memories they cannot forget.",
+    "image": "https://raw.githubusercontent.com/Saikiran-90/images/main/tsna.jpg"
+  },
+    {
+    "name": "Jiraiya",
+    "anime": "Naruto",
+    "quote": "A place where someone still thinks about you is a place you can call home.",
+    "image": "https://raw.githubusercontent.com/Saikiran-90/images/main/jiraiya.jpg"
+  },
+  {
+      "name": "Might Guy",
+    "anime": "Naruto",
+    "quote": "Youth is something you keep in your heart!",
+    "image": "https://raw.githubusercontent.com/Saikiran-90/images/main/guy.jpg"
+  },
+  {
+    "name": "Gaara",
+    "anime": "Naruto",
+    "quote": "I fight for my sake only.",
+    "image": "https://raw.githubusercontent.com/Saikiran-90/images/main/gaara.jpg"
+  },
+  {
+    "name": "Temari",
+    "anime": "Naruto",
+    "quote": "Sometimes you have to be strong for yourself.",
+    "image": "https://raw.githubusercontent.com/Saikiran-90/images/main/temari.jpg"
+  },
+  {
+    "name": "Kankuro",
+    "anime": "Naruto",
+    "quote": "Puppets are my weapon of choice.",
+    "image": "https://raw.githubusercontent.com/Saikiran-90/images/main/kankoro.jpg"
+  },
+    {
+    "name": "Hinata Hyuga",
+    "anime": "Naruto",
+    "quote": "Failure is not an option.",
+    "image": "https://raw.githubusercontent.com/Saikiran-90/images/main/Hinata.jpg"
+  },
+  {
+    "name": "Neji Hyuga",
+    "anime": "Naruto",
+    "quote": "Fear is not evil. It tells you what your weakness is.",
+    "image": "https://raw.githubusercontent.com/Saikiran-90/images/main/Neji.jpg"
+  },
+  {
+    "name": "Shikamaru Nara",
+    "anime": "Naruto",
+    "quote": "Laziness is the mother of all bad habits, but ultimately she is a mother and we should respect her.",
+    "image": "https://raw.githubusercontent.com/Saikiran-90/images/main/shikamaru.jpg"
+  },
+  {
+    "name": "Choji Akimichi",
+    "anime": "Naruto",
+    "quote": "I am not fat, I am big-boned!",
+    "image": "https://raw.githubusercontent.com/Saikiran-90/images/main/choji.jpg"
+  },
+  {
+    "name": "Ino Yamanaka",
+    "anime": "Naruto",
+    "quote": "A flower will bloom again, even if it’s cut.",
+    "image": "https://raw.githubusercontent.com/Saikiran-90/images/main/ino.jpg"
+  },
+  {
+    "name": "Rock Lee",
+    "anime": "Naruto",
+    "quote": "A dropout will beat a genius through hard work!",
+    "image": "https://raw.githubusercontent.com/Saikiran-90/images/main/lee.jpg"
+  },
+   {
+    "name": "Sakura Haruno",
+    "anime": "Naruto",
+    "quote": "A smile is the easiest way out of a difficult situation.",
+    "image": "https://raw.githubusercontent.com/Saikiran-90/images/main/sakura.jpg"
+  }
+
+
+]
